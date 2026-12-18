@@ -10,16 +10,481 @@
 @media(max-width:430px){.contact-pill{font-size:0;padding:8px 10px}.contact-pill span{font-size:13px;margin:0}.hero{min-height:640px;padding-top:45px}.hero h1{font-size:35px}.hero h2{font-size:26px}.hero-buttons{gap:9px;flex-wrap:wrap}.btn-primary,.btn-outline{height:41px;padding:0 16px;font-size:10px}.hero-slogan{font-size:14px}.product-grid{grid-template-columns:1fr}.product-card{min-height:250px;padding:14px}.product-card h3{font-size:19px}.product-card h4{text-align:left;min-height:0}.product-card p{font-size:11px}.card-actions{justify-content:flex-start}.cap-grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.about-mark{justify-content:flex-start}.about-company,.about-contact{padding:0}.about-motto{grid-column:auto}.footer{height:auto;min-height:50px;gap:8px;flex-wrap:wrap;padding:12px 16px;font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-/* Real visual assets extracted from the approved reference design */
-.hero-skyline{background-image:linear-gradient(90deg,#030916 0%,rgba(3,9,22,.08) 34%,rgba(3,9,22,0) 100%),url("../images/dallas-night-skyline.png");background-size:cover;background-position:center 48%;}
-.hero-skyline .skyline-glow,.hero-skyline .skyline-buildings,.hero-skyline .tower-ball,.hero-skyline .skyline-water{display:none}
-.laptop-art{overflow:visible}
-.laptop-art img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 18px #087dff55)}
-@media(max-width:760px){.hero-skyline{background-position:center center}.laptop-art{height:150px}}
+/* === v3 Visual Polish: Sharp Skyline, Seamless Cutout Laptop, Redesigned Products Showcase === */
 
-/* Real logos: 3D original Rocko Development {R} logo (no center fill) and real app icons */
-.brand-logo{display:block;width:60px;height:60px;object-fit:contain;flex:none;filter:drop-shadow(0 4px 8px rgba(0,0,0,.55))}
-.about-mark .brand-logo{width:50px;height:50px}
-.app-icon{background:none!important;border:0!important;box-shadow:none!important;border-radius:0;overflow:visible}
-.app-icon img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 12px rgba(0,0,0,.5))}
-@media(max-width:760px){.brand-logo{width:50px;height:50px}.about-mark .brand-logo{width:44px;height:44px}}
+/* Hero: razor-sharp skyline with clean readable scrim on desktop & mobile */
+.hero {
+  height: auto;
+  min-height: 450px;
+  padding: 58px 3.5% 52px;
+  background: #030916;
+}
+.hero-skyline {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: auto;
+  width: 68%;
+  height: 100%;
+  opacity: 1;
+  background-image:
+    linear-gradient(90deg, #030916 0%, rgba(3, 9, 22, 0.88) 18%, rgba(3, 9, 22, 0.28) 44%, rgba(3, 9, 22, 0.05) 75%, rgba(3, 9, 22, 0.22) 100%),
+    linear-gradient(180deg, rgba(3, 9, 22, 0.35) 0%, rgba(3, 9, 22, 0) 24%, rgba(3, 9, 22, 0) 76%, rgba(3, 9, 22, 0.65) 100%),
+    url("../images/dallas-night-skyline.png");
+  background-size: cover;
+  background-position: center 62%;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+.hero-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 560px;
+}
+.hero-copy h1,
+.hero-copy h2,
+.hero-copy p,
+.hero-copy .kicker {
+  text-shadow: 0 2px 18px rgba(3, 9, 22, 0.92);
+}
+.hero-copy p {
+  color: #d6e2f2;
+}
+.hero-slogan {
+  position: absolute;
+  right: 3.5%;
+  top: 12%;
+  z-index: 3;
+  font-size: clamp(17px, 1.9vw, 24px);
+  font-style: italic;
+  line-height: 1.35;
+  transform: rotate(-4deg);
+  color: #f4f8ff;
+  text-shadow: 0 3px 16px rgba(3, 9, 22, 0.95), 0 0 24px rgba(3, 9, 22, 0.85);
+}
+.hero-slogan strong {
+  font-size: 1.42em;
+  color: #16c5ff;
+}
+.hero-slogan span {
+  display: block;
+  width: 132px;
+  height: 2px;
+  background: linear-gradient(90deg, #00aaff, #58d5ff);
+  transform: rotate(-8deg);
+  margin: 6px 0 0 14px;
+  box-shadow: 0 0 14px rgba(0, 170, 255, 0.75);
+}
+
+/* Redesigned Our Products: Flagship Spotlight + Spacious 2x2 Architectural Grid, Unified Monochrome Status */
+.products {
+  padding: 68px 3% 76px;
+  background: radial-gradient(ellipse at 50% 0%, #081c3a 0%, #030916 65%);
+  border-bottom: 1px solid #163762;
+  position: relative;
+}
+.products-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+.products-inner .section-title {
+  margin-bottom: 8px;
+}
+.products-inner > h2 {
+  text-align: center;
+  font-size: clamp(26px, 2.8vw, 36px);
+  letter-spacing: -0.03em;
+  margin: 6px 0 8px;
+  color: #f5f8ff;
+}
+.products-inner .section-subtitle {
+  text-align: center;
+  font-size: 15px;
+  color: #9cb2cc;
+  margin: 0 0 38px;
+}
+
+/* Unified understated monochrome/metallic status indicator (zero rainbow badges) */
+.status-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: #9fb3c8;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(159, 179, 200, 0.18);
+  padding: 5px 11px;
+  border-radius: 999px;
+  white-space: nowrap;
+  line-height: 1;
+}
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #6c849f;
+  display: inline-block;
+  flex: none;
+}
+.status-tag.status-live {
+  color: #d6e6f5;
+  border-color: rgba(159, 179, 200, 0.28);
+}
+.status-tag.status-live .status-dot {
+  background: #22d3ee;
+  box-shadow: 0 0 8px rgba(34, 211, 238, 0.65);
+}
+
+/* Flagship Spotlight Card (Wrangle) */
+.product-spotlight {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 32px;
+  align-items: center;
+  padding: 34px 38px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(14, 31, 60, 0.72) 0%, rgba(7, 16, 33, 0.92) 100%);
+  border: 1px solid rgba(159, 179, 200, 0.2);
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  overflow: hidden;
+}
+.product-spotlight::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 8%;
+  right: 8%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(125, 211, 252, 0.45), transparent);
+}
+.spotlight-icon {
+  flex: none;
+  width: 88px;
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.spotlight-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.55));
+}
+.product-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.spotlight-body h3 {
+  margin: 0 0 6px;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: #f8fbff;
+}
+.spotlight-body h4 {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #8ccbf8;
+  line-height: 1.35;
+}
+.spotlight-body p {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #a9bcd4;
+  max-width: 520px;
+}
+.spotlight-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  flex: none;
+}
+.spotlight-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.btn-store-primary,
+.btn-store-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  padding: 0 18px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease;
+}
+.btn-store-primary {
+  background: linear-gradient(180deg, #18b0ff 0%, #007ee6 100%);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 140, 255, 0.3);
+}
+.btn-store-primary:hover {
+  transform: translateY(-1px);
+  background: linear-gradient(180deg, #2cb9ff 0%, #0888f0 100%);
+}
+.btn-store-secondary {
+  background: rgba(255, 255, 255, 0.04);
+  color: #e4eef9;
+  border: 1px solid rgba(159, 179, 200, 0.28);
+}
+.btn-store-secondary:hover {
+  transform: translateY(-1px);
+  border-color: rgba(159, 179, 200, 0.5);
+  background: rgba(255, 255, 255, 0.08);
+}
+.spotlight-actions .availability {
+  display: block;
+  margin: 0;
+  font-size: 12px;
+  color: #7f97b3;
+  text-align: right;
+}
+
+/* Clean 2x2 Architectural Grid */
+.product-grid-2x2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 22px;
+}
+.studio-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 28px 30px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.026);
+  border: 1px solid rgba(159, 179, 200, 0.14);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  transition: border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
+}
+.studio-card:hover {
+  border-color: rgba(159, 179, 200, 0.28);
+  background: rgba(255, 255, 255, 0.04);
+  transform: translateY(-2px);
+}
+.studio-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.studio-icon {
+  width: 64px;
+  height: 64px;
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.studio-icon img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.5));
+}
+.studio-card-body h3 {
+  margin: 0 0 5px;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #f5f9ff;
+}
+.studio-card-body h4 {
+  margin: 0 0 9px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #8ccbf8;
+  line-height: 1.35;
+}
+.studio-card-body p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #9eb2ca;
+}
+.studio-card-foot {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid rgba(159, 179, 200, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.meta-note {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: #7d95b0;
+}
+
+/* Seamless Cutout Laptop (zero rectangular edge) */
+.capabilities {
+  min-height: 250px;
+  padding: 36px 3%;
+  background: linear-gradient(90deg, #030916 0%, #041226 55%, #030916 100%);
+}
+.laptop-art {
+  height: 220px;
+  overflow: visible;
+  background: transparent;
+}
+.laptop-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  filter: none;
+}
+
+/* Real logos: 3D original Rocko Development {R} logo (no center fill) */
+.brand-logo {
+  display: block;
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  flex: none;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.55));
+}
+.about-mark .brand-logo {
+  width: 50px;
+  height: 50px;
+}
+
+/* Responsive adjustments */
+@media (min-width: 1500px) {
+  .hero {
+    min-height: 490px;
+  }
+  .capabilities {
+    min-height: 270px;
+  }
+}
+@media (max-width: 1020px) {
+  .product-spotlight {
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 22px;
+    padding: 28px;
+  }
+  .spotlight-actions {
+    grid-column: 1 / -1;
+    align-items: flex-start;
+    padding-top: 6px;
+  }
+  .spotlight-actions .availability {
+    text-align: left;
+  }
+}
+@media (max-width: 760px) {
+  .brand-logo {
+    width: 50px;
+    height: 50px;
+  }
+  .about-mark .brand-logo {
+    width: 44px;
+    height: 44px;
+  }
+  .hero {
+    min-height: 670px;
+    padding: 46px 20px 310px;
+  }
+  .hero-copy {
+    max-width: 100%;
+  }
+  .hero-skyline {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 315px;
+    background-image:
+      linear-gradient(180deg, #030916 0%, rgba(3, 9, 22, 0.85) 16%, rgba(3, 9, 22, 0.15) 42%, rgba(3, 9, 22, 0.25) 100%),
+      url("../images/dallas-night-skyline.png");
+    background-position: center 68%;
+  }
+  .hero-slogan {
+    top: auto;
+    bottom: 238px;
+    right: 20px;
+    font-size: 16px;
+    text-align: right;
+  }
+  .hero-slogan span {
+    margin: 5px 0 0 auto;
+    width: 108px;
+  }
+  .products {
+    padding: 48px 18px 56px;
+  }
+  .products-inner .section-subtitle {
+    margin-bottom: 26px;
+  }
+  .product-spotlight {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 24px 20px;
+  }
+  .spotlight-icon {
+    width: 68px;
+    height: 68px;
+  }
+  .spotlight-body h3 {
+    font-size: 24px;
+  }
+  .spotlight-buttons {
+    flex-wrap: wrap;
+  }
+  .product-grid-2x2 {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 16px;
+  }
+  .studio-card {
+    padding: 22px 20px;
+    gap: 14px;
+  }
+  .studio-icon {
+    width: 56px;
+    height: 56px;
+  }
+  .laptop-art {
+    height: 195px;
+    max-width: 420px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+@media (max-width: 430px) {
+  .hero {
+    min-height: 680px;
+    padding: 42px 18px 305px;
+  }
+  .hero-slogan {
+    bottom: 234px;
+    right: 16px;
+    font-size: 15px;
+  }
+}

@@ -26,12 +26,7 @@
 
 <main>
 <section class="hero" id="home">
-  <div class="hero-skyline" aria-hidden="true">
-    <div class="skyline-glow"></div><div class="skyline-buildings">
-      <i class="b1"></i><i class="b2"></i><i class="b3"></i><i class="b4"></i><i class="b5"></i><i class="b6"></i><i class="b7"></i><i class="b8"></i><i class="b9"></i><i class="b10"></i><i class="b11"></i>
-    </div>
-    <div class="tower-ball"><span></span></div><div class="skyline-water"></div>
-  </div>
+  <div class="hero-skyline" aria-hidden="true"></div>
   <div class="hero-copy">
     <div class="kicker">INNOVATION. CODE. IMPACT.</div>
     <h1>Rocko Development LLC</h1>
@@ -43,41 +38,93 @@
 </section>
 
 <section class="products" id="products">
-  <div class="section-title"><span></span><b>OUR PRODUCTS</b><span></span></div>
-  <h2>Innovative Apps for Real-World Needs</h2>
-  <p class="section-subtitle">Purpose-built. Expertly engineered. Always evolving.</p>
-  <div class="product-grid">
-    <article class="product-card wrangle">
-      <div class="product-head"><div class="app-icon wrangle-icon"><img src="assets/img/wrangle-logo.png" width="62" height="62" alt="Wrangle logo" decoding="async"></div><span class="status live">Live on Google Play</span></div>
-      <h3>Wrangle</h3><h4>You say it once.<br>Scout handles the rest.</h4>
-      <p>A group hangout planner for adults 18+. Plan, invite, and let Scout do the work.</p>
-      <div class="card-actions"><a class="play-link" href="https://play.google.com/store/apps/details?id=app.wrangle" target="_blank" rel="noopener">▶ Google Play</a><a href="https://wrangleapp.tech/" target="_blank" rel="noopener">Visit Wrangle →</a></div>
-      <small class="availability">iOS version in App Store review</small>
+  <div class="products-inner">
+    <div class="section-title"><span></span><b>OUR PRODUCTS</b><span></span></div>
+    <h2>Innovative Apps for Real-World Needs</h2>
+    <p class="section-subtitle">Purpose-built. Expertly engineered. Always evolving.</p>
+
+    <article class="product-spotlight">
+      <div class="spotlight-icon">
+        <img src="assets/img/wrangle-logo.png" width="88" height="88" alt="Wrangle logo" decoding="async">
+      </div>
+      <div class="spotlight-body">
+        <div class="product-meta-row">
+          <span class="status-tag status-live"><i class="status-dot" aria-hidden="true"></i>Live on Google Play</span>
+        </div>
+        <h3>Wrangle</h3>
+        <h4>You say it once. Scout handles the rest.</h4>
+        <p>A group hangout planner for adults 18+. Plan, invite, and let Scout do the work.</p>
+      </div>
+      <div class="spotlight-actions">
+        <div class="spotlight-buttons">
+          <a class="btn-store-primary" href="https://play.google.com/store/apps/details?id=app.wrangle" target="_blank" rel="noopener">▶ Google Play</a>
+          <a class="btn-store-secondary" href="https://wrangleapp.tech/" target="_blank" rel="noopener">Visit Wrangle →</a>
+        </div>
+        <small class="availability">iOS version in App Store review</small>
+      </div>
     </article>
-    <article class="product-card crewora">
-      <div class="product-head"><div class="app-icon crewora-icon"><img src="assets/img/crewora-logo.png" width="62" height="62" alt="Crewora logo" decoding="async"></div><span class="status development">In Development</span></div>
-      <h3>Crewora</h3><h4>Every turnover,<br>guest-ready.</h4>
-      <p>Turnover operations for vacation rental cleaning companies.</p>
-      <div class="card-actions"><span class="learn-label">Working prototype</span></div>
-    </article>
-    <article class="product-card crashguide">
-      <div class="product-head"><div class="app-icon crash-icon"><img src="assets/img/crashguide-logo.png" width="62" height="62" alt="CrashGuide logo" decoding="async"></div><span class="status testing">In Testing</span></div>
-      <h3>CrashGuide</h3><h4>Step-by-step accident help.</h4>
-      <p>Guided accident documentation with organized evidence and a claim-ready report.</p>
-      <div class="card-actions"><span class="learn-label">Mobile app</span></div>
-    </article>
-    <article class="product-card beethoven">
-      <div class="product-head"><div class="app-icon beethoven-icon"><img src="assets/img/beethovens-alley-logo.png" width="62" height="62" alt="Beethoven’s Alley logo" decoding="async"></div><span class="status closed">Closed Testing</span></div>
-      <h3>Beethoven’s Alley</h3><h4>Know your music.<br>Understand its use.</h4>
-      <p>Research tools to help recording artists find documented music uses and prepare outreach.</p>
-      <div class="card-actions"><span class="learn-label">18+ · Google Play testing</span></div>
-    </article>
-    <article class="product-card permit">
-      <div class="product-head"><div class="app-icon permit-icon"><img src="assets/img/permitpilot-logo.png" width="62" height="62" alt="PermitPilot logo" decoding="async"></div><span class="status development">In Development</span></div>
-      <h3>PermitPilot</h3><h4>Keep your projects<br>on track.</h4>
-      <p>Manage permits, home projects, contractor quotes, and property records together.</p>
-      <div class="card-actions"><span class="learn-label">Homeowner app</span></div>
-    </article>
+
+    <div class="product-grid-2x2">
+      <article class="studio-card">
+        <div class="studio-card-head">
+          <div class="studio-icon"><img src="assets/img/crewora-logo.png" width="64" height="64" alt="Crewora logo" decoding="async"></div>
+          <span class="status-tag"><i class="status-dot" aria-hidden="true"></i>In Development</span>
+        </div>
+        <div class="studio-card-body">
+          <h3>Crewora</h3>
+          <h4>Every turnover, guest-ready.</h4>
+          <p>Turnover operations for vacation rental cleaning companies.</p>
+        </div>
+        <div class="studio-card-foot">
+          <span class="meta-note">Working prototype</span>
+        </div>
+      </article>
+
+      <article class="studio-card">
+        <div class="studio-card-head">
+          <div class="studio-icon"><img src="assets/img/crashguide-logo.png" width="64" height="64" alt="CrashGuide logo" decoding="async"></div>
+          <span class="status-tag"><i class="status-dot" aria-hidden="true"></i>In Testing</span>
+        </div>
+        <div class="studio-card-body">
+          <h3>CrashGuide</h3>
+          <h4>Step-by-step accident help.</h4>
+          <p>Guided accident documentation with organized evidence and a claim-ready report.</p>
+        </div>
+        <div class="studio-card-foot">
+          <span class="meta-note">Mobile app</span>
+        </div>
+      </article>
+
+      <article class="studio-card">
+        <div class="studio-card-head">
+          <div class="studio-icon"><img src="assets/img/beethovens-alley-logo.png" width="64" height="64" alt="Beethoven’s Alley logo" decoding="async"></div>
+          <span class="status-tag"><i class="status-dot" aria-hidden="true"></i>Closed Testing</span>
+        </div>
+        <div class="studio-card-body">
+          <h3>Beethoven’s Alley</h3>
+          <h4>Know your music. Understand its use.</h4>
+          <p>Research tools to help recording artists find documented music uses and prepare outreach.</p>
+        </div>
+        <div class="studio-card-foot">
+          <span class="meta-note">18+ · Google Play testing</span>
+        </div>
+      </article>
+
+      <article class="studio-card">
+        <div class="studio-card-head">
+          <div class="studio-icon"><img src="assets/img/permitpilot-logo.png" width="64" height="64" alt="PermitPilot logo" decoding="async"></div>
+          <span class="status-tag"><i class="status-dot" aria-hidden="true"></i>In Development</span>
+        </div>
+        <div class="studio-card-body">
+          <h3>PermitPilot</h3>
+          <h4>Keep your projects on track.</h4>
+          <p>Manage permits, home projects, contractor quotes, and property records together.</p>
+        </div>
+        <div class="studio-card-foot">
+          <span class="meta-note">Homeowner app</span>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -87,7 +134,7 @@
     <div><b>⌘</b><span>Mobile App<br>Development</span></div><div><b>⌨</b><span>Custom Software<br>Development</span></div><div><b>☁</b><span>Web Applications<br>&amp; Services</span></div>
     <div><b>◇</b><span>AI-Assisted<br>Experiences</span></div><div><b>⚙</b><span>Workflow &amp;<br>Operations Tools</span></div><div><b>↗</b><span>Product Design<br>&amp; Strategy</span></div>
   </div>
-  <div class="laptop-art"><img src="assets/images/neon-code-laptop.png" alt="Laptop displaying software code with blue and violet neon lighting"></div>
+  <div class="laptop-art"><img src="assets/images/neon-code-laptop.png" alt="Laptop displaying software code with blue and violet neon lighting" decoding="async"></div>
 </section>
 
 <section class="about" id="about">
