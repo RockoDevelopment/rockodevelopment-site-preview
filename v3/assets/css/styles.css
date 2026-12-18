@@ -614,3 +614,80 @@
 }
 .hero-slogan .slogan-a { display: block; width: auto; height: auto; background: none; transform: none; margin: 0; box-shadow: none; }
 .hero-slogan .slogan-b { display: block; }
+
+/* === Mobile fix: keep every product card the same full width and stop status pills / text from overflowing on phones === */
+.product-spotlight,
+.spotlight-icon,
+.spotlight-body,
+.spotlight-actions,
+.spotlight-buttons,
+.product-meta-row,
+.product-grid-2x2,
+.studio-card,
+.studio-card-head,
+.studio-card-body,
+.studio-card-foot,
+.feature-columns,
+.feature-columns > div,
+.feature-list,
+.feature-list li {
+  min-width: 0;
+  box-sizing: border-box;
+}
+.spotlight-body,
+.studio-card-body,
+.feature-list li,
+.spotlight-body p,
+.studio-card-body p {
+  overflow-wrap: break-word;
+}
+@media (max-width: 760px) {
+  .product-spotlight,
+  .spotlight-icon,
+  .spotlight-body,
+  .spotlight-actions,
+  .spotlight-buttons,
+  .product-meta-row,
+  .product-grid-2x2,
+  .studio-card,
+  .studio-card-head,
+  .studio-card-body,
+  .studio-card-foot,
+  .feature-columns,
+  .feature-columns > div,
+  .feature-list,
+  .feature-list li {
+    max-width: 100%;
+  }
+  .product-spotlight,
+  .studio-card {
+    width: 100%;
+  }
+  .product-spotlight {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .product-grid-2x2 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .spotlight-body,
+  .spotlight-actions {
+    width: 100%;
+  }
+  .spotlight-actions {
+    align-items: flex-start;
+  }
+  .studio-card-head {
+    flex-wrap: nowrap;
+  }
+  .status-tag {
+    max-width: 100%;
+    min-width: 0;
+    flex-wrap: wrap;
+    white-space: normal;
+    line-height: 1.35;
+    letter-spacing: 0.08em;
+  }
+  .studio-card-head .status-tag {
+    flex: 0 1 auto;
+  }
+}
