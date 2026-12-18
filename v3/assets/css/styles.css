@@ -10,6 +10,13 @@
 @media(max-width:430px){.contact-pill{font-size:0;padding:8px 10px}.contact-pill span{font-size:13px;margin:0}.hero{min-height:640px;padding-top:45px}.hero h1{font-size:35px}.hero h2{font-size:26px}.hero-buttons{gap:9px;flex-wrap:wrap}.btn-primary,.btn-outline{height:41px;padding:0 16px;font-size:10px}.hero-slogan{font-size:14px}.product-grid{grid-template-columns:1fr}.product-card{min-height:250px;padding:14px}.product-card h3{font-size:19px}.product-card h4{text-align:left;min-height:0}.product-card p{font-size:11px}.card-actions{justify-content:flex-start}.cap-grid{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}.about-mark{justify-content:flex-start}.about-company,.about-contact{padding:0}.about-motto{grid-column:auto}.footer{height:auto;min-height:50px;gap:8px;flex-wrap:wrap;padding:12px 16px;font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+/* Real visual assets extracted from the approved reference design */
+.hero-skyline{background-image:linear-gradient(90deg,#030916 0%,rgba(3,9,22,.08) 34%,rgba(3,9,22,0) 100%),url("../images/dallas-night-skyline.png");background-size:cover;background-position:center 48%;}
+.hero-skyline .skyline-glow,.hero-skyline .skyline-buildings,.hero-skyline .tower-ball,.hero-skyline .skyline-water{display:none}
+.laptop-art{overflow:visible}
+.laptop-art img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 0 18px #087dff55)}
+@media(max-width:760px){.hero-skyline{background-position:center center}.laptop-art{height:150px}}
+
 /* Real logos: 3D original Rocko Development {R} logo (no center fill) and real app icons */
 .brand-logo{display:block;width:60px;height:60px;object-fit:contain;flex:none;filter:drop-shadow(0 4px 8px rgba(0,0,0,.55))}
 .about-mark .brand-logo{width:50px;height:50px}
