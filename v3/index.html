@@ -9,6 +9,9 @@
   <link rel="icon" href="assets/img/favicon-64.png" type="image/png">
   <link rel="icon" href="assets/img/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Cormorant+Garamond:ital,wght@1,500;1,600&amp;display=swap">
   <link rel="stylesheet" href="assets/css/styles.css">
   <script src="assets/js/main.js" defer></script>
 </head>
@@ -34,7 +37,30 @@
     <p>From powerful consumer apps to purpose-built technology, Rocko Development creates practical, thoughtfully engineered solutions for real-world needs.</p>
     <div class="hero-buttons"><a class="btn-primary" href="#products">Explore Our Products <b>→</b></a><a class="btn-outline" href="#about">Learn About Rocko</a></div>
   </div>
-  <div class="hero-slogan">Dream It. Build It.<br><strong>Together.</strong><span></span></div>
+  <div class="hero-slogan">
+    <div class="slogan-a">Dream It. Build It.</div>
+    <strong class="slogan-b">Together.</strong>
+    <svg class="slogan-swoosh" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="swooshFill" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#16c5ff" stop-opacity="0"/>
+          <stop offset=".18" stop-color="#16c5ff" stop-opacity=".95"/>
+          <stop offset=".55" stop-color="#7fdcff" stop-opacity="1"/>
+          <stop offset=".85" stop-color="#e6f7ff" stop-opacity=".9"/>
+          <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="swooshThin" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#16c5ff" stop-opacity="0"/>
+          <stop offset=".3" stop-color="#4fd2ff" stop-opacity=".7"/>
+          <stop offset="1" stop-color="#bfefff" stop-opacity="0"/>
+        </linearGradient>
+        <filter id="swooshGlow" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="2.2"/></filter>
+      </defs>
+      <path d="M6 44 C 70 54, 160 44, 226 26 C 256 17, 278 10, 294 4 C 276 14, 252 24, 224 32 C 158 50, 70 58, 6 44 Z" fill="url(#swooshFill)" opacity=".55" filter="url(#swooshGlow)"/>
+      <path d="M6 44 C 70 54, 160 44, 226 26 C 256 17, 278 10, 294 4 C 276 14, 252 24, 224 32 C 158 50, 70 58, 6 44 Z" fill="url(#swooshFill)"/>
+      <path d="M30 56 C 96 60, 176 50, 240 34" fill="none" stroke="url(#swooshThin)" stroke-width="1.2" stroke-linecap="round"/>
+    </svg>
+  </div>
 </section>
 
 <section class="products" id="products">
@@ -49,11 +75,17 @@
       </div>
       <div class="spotlight-body">
         <div class="product-meta-row">
-          <span class="status-tag status-live"><i class="status-dot" aria-hidden="true"></i>Live on Google Play</span>
+          <span class="status-tag status-live"><i class="status-dot" aria-hidden="true"></i>Live on Google Play · iOS in App Store review</span>
         </div>
         <h3>Wrangle</h3>
-        <h4>You say it once. Scout handles the rest.</h4>
-        <p>A group hangout planner for adults 18+. Plan, invite, and let Scout do the work.</p>
+        <h4>“You say it once. Scout handles the rest.”</h4>
+        <p>Wrangle is a group hangout planner for adults 18+. Type a plan in plain language, pick a spot from Scout’s picks, invite your Crew, and let Roundup gather everyone’s replies.</p>
+        <ul class="feature-list spotlight-features">
+          <li>Type a plan in plain language and Scout reads it back</li>
+          <li>Choose a spot from Scout’s picks</li>
+          <li>Invite your Crew to the plan</li>
+          <li>Roundup gathers everyone’s “I’m in,” “Maybe,” or “Can’t” replies</li>
+        </ul>
       </div>
       <div class="spotlight-actions">
         <div class="spotlight-buttons">
@@ -68,16 +100,28 @@
       <article class="studio-card">
         <div class="studio-card-head">
           <div class="studio-icon"><img src="assets/img/crewora-logo.png" width="64" height="64" alt="Crewora logo" decoding="async"></div>
-          <span class="status-tag"><i class="status-dot" aria-hidden="true"></i>In Development</span>
+          <span class="status-tag"><i class="status-dot" aria-hidden="true"></i>In Development · Android Prototype</span>
         </div>
         <div class="studio-card-body">
           <h3>Crewora</h3>
-          <h4>Every turnover, guest-ready.</h4>
-          <p>Turnover operations for vacation rental cleaning companies.</p>
+          <h4>“Every turnover, guest-ready.”</h4>
+          <p>Crewora is an operations app for vacation rental cleaning companies, built for tight checkout-to-check-in windows such as an 11 AM checkout and a 3 PM check-in. It brings two sides into one app: the cleaners in the field and the managers running the schedule.</p>
+          <div class="feature-columns">
+            <div><h5>For cleaners</h5><ul class="feature-list">
+              <li>See today’s turnovers and check-in countdowns</li>
+              <li>Clock in inside the property’s geofence</li>
+              <li>Complete room-by-room checklists with photos lined up against the owner’s reference shots, plus optional walkthrough video</li>
+              <li>Resolve or flag issues and claim open shifts</li>
+            </ul></div>
+            <div><h5>For managers</h5><ul class="feature-list">
+              <li>Monitor every turnover live on one dashboard</li>
+              <li>Assign cleaners by availability and distance</li>
+              <li>Review flags from the field</li>
+              <li>Send owners a room-by-room inspection report</li>
+            </ul></div>
+          </div>
         </div>
-        <div class="studio-card-foot">
-          <span class="meta-note">Working prototype</span>
-        </div>
+        <div class="studio-card-foot"><span class="meta-note">Vacation rental operations · Working prototype</span></div>
       </article>
 
       <article class="studio-card">
@@ -88,26 +132,37 @@
         <div class="studio-card-body">
           <h3>CrashGuide</h3>
           <h4>Step-by-step accident help.</h4>
-          <p>Guided accident documentation with organized evidence and a claim-ready report.</p>
+          <p>A free, offline-first mobile app that gives drivers guided, step-by-step help right after a car accident.</p>
+          <ul class="feature-list">
+            <li>Walks through a safety checklist and a structured evidence flow so critical details aren’t missed while stressed</li>
+            <li>Captures timestamped, GPS-tagged damage and scene photos, witnesses, other driver info, and police report numbers</li>
+            <li>Offline OCR scanning reads printed text on insurance cards and IDs</li>
+            <li>Generates a one-tap, claim-ready PDF report for the driver’s insurer</li>
+            <li>Optional, user-opened neutral directory of nearby car accident lawyers ranked by public Google ratings; not an endorsement or referral</li>
+          </ul>
+          <p class="privacy-note">Crash and GPS data are never sold or licensed.</p>
         </div>
-        <div class="studio-card-foot">
-          <span class="meta-note">Mobile app</span>
-        </div>
+        <div class="studio-card-foot"><span class="meta-note">Post-accident guidance · Free mobile app</span></div>
       </article>
 
       <article class="studio-card">
         <div class="studio-card-head">
           <div class="studio-icon"><img src="assets/img/beethovens-alley-logo.png" width="64" height="64" alt="Beethoven’s Alley logo" decoding="async"></div>
-          <span class="status-tag"><i class="status-dot" aria-hidden="true"></i>Closed Testing</span>
+          <span class="status-tag"><i class="status-dot" aria-hidden="true"></i>Closed Testing · Google Play · 18+</span>
         </div>
         <div class="studio-card-body">
           <h3>Beethoven’s Alley</h3>
           <h4>Know your music. Understand its use.</h4>
-          <p>Research tools to help recording artists find documented music uses and prepare outreach.</p>
+          <p>Beethoven’s Alley helps recording artists look up their catalog in public databases and scan for publicly documented uses of their music.</p>
+          <ul class="feature-list">
+            <li>Scans for publicly documented film, TV, advertising, trailer, and game uses of their music</li>
+            <li>Review estimates of what may be owed</li>
+            <li>Draft outreach and related paperwork to follow up</li>
+            <li>People or companies who used the music pay the artist directly; the app never holds, transfers, or receives money</li>
+          </ul>
+          <p class="privacy-note">Generated drafts are not legal advice.</p>
         </div>
-        <div class="studio-card-foot">
-          <span class="meta-note">18+ · Google Play testing</span>
-        </div>
+        <div class="studio-card-foot"><span class="meta-note">Music catalog discovery · 18+</span></div>
       </article>
 
       <article class="studio-card">
@@ -118,11 +173,15 @@
         <div class="studio-card-body">
           <h3>PermitPilot</h3>
           <h4>Keep your projects on track.</h4>
-          <p>Manage permits, home projects, contractor quotes, and property records together.</p>
+          <p>PermitPilot is a homeowner app that keeps everything about a home organized in one place, so homeowners can track approvals, documentation, and project history without scattered folders or emails.</p>
+          <ul class="feature-list">
+            <li>Permits and home renovation projects together</li>
+            <li>Contractor quotes kept with the project</li>
+            <li>Insurance claims and property records in one place</li>
+            <li>Track approvals, documentation, and project history</li>
+          </ul>
         </div>
-        <div class="studio-card-foot">
-          <span class="meta-note">Homeowner app</span>
-        </div>
+        <div class="studio-card-foot"><span class="meta-note">Home project organization · Homeowner app</span></div>
       </article>
     </div>
   </div>
