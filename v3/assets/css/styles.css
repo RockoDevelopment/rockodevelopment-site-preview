@@ -691,3 +691,55 @@
     flex: 0 1 auto;
   }
 }
+
+/* === Product cards: shared top row (logo top-left, status top-right), one paragraph + four single-column bullets === */
+.product-spotlight {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 18px;
+}
+.product-spotlight > .studio-card-head {
+  width: 100%;
+}
+.spotlight-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 32px;
+  align-items: end;
+  min-width: 0;
+}
+.spotlight-main .spotlight-actions {
+  align-self: end;
+  justify-content: flex-end;
+  padding-bottom: 2px;
+}
+.spotlight-body .feature-list,
+.studio-card-body .feature-list {
+  grid-template-columns: minmax(0, 1fr);
+}
+.spotlight-body h4,
+.studio-card-body h4 {
+  font-style: italic;
+}
+.studio-card-body .feature-list {
+  margin-top: 14px;
+}
+@media (max-width: 1020px) {
+  .spotlight-main {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .spotlight-main .spotlight-actions {
+    align-items: flex-start;
+  }
+}
+@media (max-width: 760px) {
+  .product-spotlight {
+    gap: 16px;
+  }
+  .product-spotlight .studio-icon {
+    width: 56px;
+    height: 56px;
+  }
+}

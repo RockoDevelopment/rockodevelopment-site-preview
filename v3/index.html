@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Cormorant+Garamond:ital,wght@1,500;1,600&amp;display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/styles.css?v=5">
   <script src="assets/js/main.js" defer></script>
 </head>
 <body>
@@ -70,29 +70,28 @@
     <p class="section-subtitle">Purpose-built. Expertly engineered. Always evolving.</p>
 
     <article class="product-spotlight">
-      <div class="spotlight-icon">
-        <img src="assets/img/wrangle-logo.png" width="88" height="88" alt="Wrangle logo" decoding="async">
+      <div class="studio-card-head">
+        <div class="studio-icon"><img src="assets/img/wrangle-logo.png" width="64" height="64" alt="Wrangle logo" decoding="async"></div>
+        <span class="status-tag status-live"><i class="status-dot" aria-hidden="true"></i>Live</span>
       </div>
-      <div class="spotlight-body">
-        <div class="product-meta-row">
-          <span class="status-tag status-live"><i class="status-dot" aria-hidden="true"></i>Live</span>
+      <div class="spotlight-main">
+        <div class="spotlight-body">
+          <h3>Wrangle</h3>
+          <h4>“You say it once. Scout handles the rest.”</h4>
+          <p>Wrangle is a group hangout planner for adults 18+. Type a plan in plain language, pick a spot from Scout’s picks, invite your Crew, and let Roundup gather everyone’s replies.</p>
+          <ul class="feature-list">
+            <li>Type a plan in plain language and Scout reads it back</li>
+            <li>Choose a spot from Scout’s picks</li>
+            <li>Invite your Crew to the plan</li>
+            <li>Roundup gathers everyone’s “I’m in,” “Maybe,” or “Can’t” replies</li>
+          </ul>
         </div>
-        <h3>Wrangle</h3>
-        <h4>“You say it once. Scout handles the rest.”</h4>
-        <p>Wrangle is a group hangout planner for adults 18+. Type a plan in plain language, pick a spot from Scout’s picks, invite your Crew, and let Roundup gather everyone’s replies.</p>
-        <ul class="feature-list spotlight-features">
-          <li>Type a plan in plain language and Scout reads it back</li>
-          <li>Choose a spot from Scout’s picks</li>
-          <li>Invite your Crew to the plan</li>
-          <li>Roundup gathers everyone’s “I’m in,” “Maybe,” or “Can’t” replies</li>
-        </ul>
-      </div>
-      <div class="spotlight-actions">
-        <div class="spotlight-buttons">
-          <a class="btn-store-primary" href="https://play.google.com/store/apps/details?id=app.wrangle" target="_blank" rel="noopener">▶ Google Play</a>
-          <a class="btn-store-secondary" href="https://wrangleapp.tech/" target="_blank" rel="noopener">Visit Wrangle →</a>
+        <div class="spotlight-actions">
+          <div class="spotlight-buttons">
+            <a class="btn-store-primary" href="https://play.google.com/store/apps/details?id=app.wrangle" target="_blank" rel="noopener">▶ Google Play</a>
+            <a class="btn-store-secondary" href="https://wrangleapp.tech/" target="_blank" rel="noopener">Visit Wrangle →</a>
+          </div>
         </div>
-        <small class="availability">iOS version in App Store review</small>
       </div>
     </article>
 
@@ -105,23 +104,14 @@
         <div class="studio-card-body">
           <h3>Crewora</h3>
           <h4>“Every turnover, guest-ready.”</h4>
-          <p>Crewora is an operations app for vacation rental cleaning companies, built for tight checkout-to-check-in windows such as an 11 AM checkout and a 3 PM check-in. It brings two sides into one app: the cleaners in the field and the managers running the schedule.</p>
-          <div class="feature-columns">
-            <div><h5>For cleaners</h5><ul class="feature-list">
-              <li>See today’s turnovers and check-in countdowns</li>
-              <li>Clock in inside the property’s geofence</li>
-              <li>Complete room-by-room checklists with photos lined up against the owner’s reference shots, plus optional walkthrough video</li>
-              <li>Resolve or flag issues and claim open shifts</li>
-            </ul></div>
-            <div><h5>For managers</h5><ul class="feature-list">
-              <li>Monitor every turnover live on one dashboard</li>
-              <li>Assign cleaners by availability and distance</li>
-              <li>Review flags from the field</li>
-              <li>Send owners a room-by-room inspection report</li>
-            </ul></div>
-          </div>
+          <p>Crewora is an operations app for vacation rental cleaning companies, built for tight checkout-to-check-in windows such as an 11 AM checkout and a 3 PM check-in. It brings the cleaners in the field and the managers running the schedule into one app.</p>
+          <ul class="feature-list">
+            <li>Cleaners see today’s turnovers and check-in countdowns</li>
+            <li>Room-by-room photo checklists, matched to owner reference shots</li>
+            <li>Managers track every turnover live and assign cleaners</li>
+            <li>Owners receive a room-by-room inspection report</li>
+          </ul>
         </div>
-        <div class="studio-card-foot"><span class="meta-note">Vacation rental operations · Working prototype</span></div>
       </article>
 
       <article class="studio-card">
@@ -132,17 +122,14 @@
         <div class="studio-card-body">
           <h3>CrashGuide</h3>
           <h4>Step-by-step accident help.</h4>
-          <p>A free, offline-first mobile app that gives drivers guided, step-by-step help right after a car accident.</p>
+          <p>A free, offline-first mobile app that gives drivers guided, step-by-step help right after a car accident. Crash and GPS data are never sold or licensed.</p>
           <ul class="feature-list">
-            <li>Walks through a safety checklist and a structured evidence flow so critical details aren’t missed while stressed</li>
-            <li>Captures timestamped, GPS-tagged damage and scene photos, witnesses, other driver info, and police report numbers</li>
-            <li>Offline OCR scanning reads printed text on insurance cards and IDs</li>
-            <li>Generates a one-tap, claim-ready PDF report for the driver’s insurer</li>
-            <li>Optional, user-opened neutral directory of nearby car accident lawyers ranked by public Google ratings; not an endorsement or referral</li>
+            <li>Guided safety checklist and structured evidence flow</li>
+            <li>Timestamped, GPS-tagged photos, witnesses, and report numbers</li>
+            <li>Offline OCR scanning of insurance cards and IDs</li>
+            <li>One-tap, claim-ready PDF report for the driver’s insurer</li>
           </ul>
-          <p class="privacy-note">Crash and GPS data are never sold or licensed.</p>
         </div>
-        <div class="studio-card-foot"><span class="meta-note">Post-accident guidance · Free mobile app</span></div>
       </article>
 
       <article class="studio-card">
@@ -155,14 +142,12 @@
           <h4>Know your music. Understand its use.</h4>
           <p>Beethoven’s Alley helps recording artists look up their catalog in public databases and scan for publicly documented uses of their music.</p>
           <ul class="feature-list">
-            <li>Scans for publicly documented film, TV, advertising, trailer, and game uses of their music</li>
+            <li>Scans for documented film, TV, ad, trailer, and game uses</li>
             <li>Review estimates of what may be owed</li>
             <li>Draft outreach and related paperwork to follow up</li>
-            <li>People or companies who used the music pay the artist directly; the app never holds, transfers, or receives money</li>
+            <li>Users of the music pay the artist directly; the app never handles money</li>
           </ul>
-          <p class="privacy-note">Generated drafts are not legal advice.</p>
         </div>
-        <div class="studio-card-foot"><span class="meta-note">Music catalog discovery · 18+</span></div>
       </article>
 
       <article class="studio-card">
@@ -181,7 +166,6 @@
             <li>Track approvals, documentation, and project history</li>
           </ul>
         </div>
-        <div class="studio-card-foot"><span class="meta-note">Home project organization · Homeowner app</span></div>
       </article>
     </div>
   </div>
