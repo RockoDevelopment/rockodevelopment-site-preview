@@ -154,7 +154,7 @@ h1 span, h2 span { background: linear-gradient(95deg, #7bc9ff 4%, #7b9fff 48%, #
   .section-heading { align-items: start; flex-direction: column; gap: 18px; }
   .section-summary { max-width: 560px; }
   .product-card { grid-template-columns: 1fr; }
-  .product-visual { min-height: 185px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .product-visual { min-height: 210px; border-right: 0; border-bottom: 1px solid var(--line); }
   .approach-layout, .company-layout { grid-template-columns: 1fr; gap: 38px; }
   .company-facts { max-width: none; }
 }
@@ -184,7 +184,7 @@ h1 span, h2 span { background: linear-gradient(95deg, #7bc9ff 4%, #7b9fff 48%, #
   .section-heading { margin-bottom: 32px; }
   .section-heading h2, .approach-layout h2, .company-copy h2 { font-size: 37px; }
   .product-list { gap: 14px; }
-  .product-visual { min-height: 160px; }
+  .product-visual { min-height: 200px; }
   .product-logo img { width: 88px; height: 88px; }
   .brand-logo { width: 40px; height: 40px; }
   .product-content { padding: 23px 20px 25px; }
