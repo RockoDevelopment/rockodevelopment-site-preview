@@ -186,7 +186,7 @@ p{margin:0}
 .creator .eyebrow{color:var(--gold)}
 .creator h3{font-family:var(--serif);font-weight:400;font-size:32px;margin:4px 0 8px;color:var(--cream)}
 .creator p{color:var(--cream-muted);max-width:760px}
-.creator .ba{flex:none;width:80px;height:auto}
+.creator .ba{flex:none;width:150px;height:auto}
 
 /* final */
 .final{border-radius:28px;margin:0 0 76px;text-align:center}
