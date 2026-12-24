@@ -1,0 +1,25 @@
+# Rocko Development LLC
+
+> Rocko Development LLC is a software studio in Fort Worth, Texas, founded January 2026. It builds practical software products for real-world needs, including consumer apps and purpose-built technology.
+
+Website: https://rockodevelopment.com/
+Contact: contact@rockodevelopment.com
+X: https://x.com/RockoDevLLC
+
+## Live products
+
+- [Wrangle](https://rockodevelopment.com/apps/wrangle/): Wrangle is a group hangout planner for adults 18+. Type a plan in plain language, pick a spot from Scout's picks, invite your Crew, and let Roundup gather everyone's "I'm in," "Maybe," or "Can't" replies. Google Play: https://play.google.com/store/apps/details?id=app.wrangle
+- [Meadowkind](https://rockodevelopment.com/meadowkind/): Meadowkind is an evidence-labeled herbal guide, natural remedies reference, drug-herb interaction checker, and live camera plant scanner for Android (adults 18+). It includes 105 evidence-labeled herbs and plants, 54 wellness concerns and 78 natural remedy practices, an herbal safety check across 176 medication and herb safety interactions with free single-herb Remedy Safety Checks, Ask Meadow AI, a live camera plant scanner, Natural Recipe Studio, Daily Care Plans, Guided Breathwork, Practitioner Summary, and optional sync with Android Health Connect, Samsung Galaxy Watch, or Bluetooth LE wellness bands. Meadowkind is an educational wellness reference for adults 18+, not a medical device or clinical service. Google Play: https://play.google.com/store/apps/details?id=com.rockodevelopment.meadowkind
+
+## Other products
+
+- Beethoven's Alley (In Testing): helps recording artists look up their catalog in public databases and scan for publicly documented uses of their music.
+- CrashGuide (In Testing): a free, offline-first mobile app that gives drivers guided, step-by-step help right after a car accident.
+- Crewora (In Development): an operations app for vacation rental cleaning companies.
+- PermitPilot (In Development): a homeowner app that keeps permits, renovation projects, contractor quotes, insurance claims, and property records organized in one place.
+
+## Policies
+
+- [Meadowkind Privacy Policy](https://rockodevelopment.com/meadowkind/policy/)
+- [Wrangle Privacy Policy](https://rockodevelopment.com/wrangle/privacy/)
+- [Wrangle Terms of Use](https://rockodevelopment.com/wrangle/terms/)

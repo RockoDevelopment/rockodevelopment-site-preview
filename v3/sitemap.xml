@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sitemap for rockodevelopment.com
+  Location: public_html/sitemap.xml (site root).
+  Prepared Sunday, Nov 15, 2026, America/Chicago, from SEO Bot's draft,
+  with the product page URL uncommented because this package also
+  includes public_html/apps/wrangle/index.html.
+
+  Canonical host: https://rockodevelopment.com (matches the homepage og:url).
+  www is not listed (duplicate of the canonical homepage).
+
+  Not listed (on purpose):
+  - https://rockodevelopment.com/wrangle/ — HTTP 200 but meta robots
+    noindex, nofollow (invite landing page).
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://rockodevelopment.com/</loc>
+  </url>
+  <url>
+    <loc>https://rockodevelopment.com/apps/wrangle/</loc>
+  </url>
+  <url>
+    <loc>https://rockodevelopment.com/wrangle/privacy/</loc>
+  </url>
+  <url>
+    <loc>https://rockodevelopment.com/wrangle/terms/</loc>
+  </url>
+  <url>
+    <loc>https://rockodevelopment.com/wrangle/child-safety/</loc>
+  </url>
+  <url>
+    <loc>https://rockodevelopment.com/meadowkind/</loc>
+  </url>
+  <url>
+    <loc>https://rockodevelopment.com/meadowkind/policy/</loc>
+  </url>
+</urlset>
